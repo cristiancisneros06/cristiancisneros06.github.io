@@ -30,7 +30,8 @@ Alongside the histogram model, I'm training a sequence model on consecutive stre
   <figcaption>Pipeline overview.</figcaption>
 </figure>
 
-## Dimension spectrum
+<details markdown="1">
+<summary style="font-size:1.3em; font-weight:bold; cursor:pointer; margin:1em 0 0.5em;">Dimension spectrum</summary>
 
 Mass exponents τ(q), generalized dimensions D(q), and singularity spectra f(α), computed by box counting and a Legendre transform. These are preliminary results. Different numerical methods give different estimates, and how far they disagree depends on each attractor's geometry and on each method's own instabilities. For negative q, box counting becomes unstable: sparsely populated boxes dominate the sum, so it overestimates. The first figure has no error bars; it's only meant to show how the curves change with the parameters.
 
@@ -40,10 +41,24 @@ Mass exponents τ(q), generalized dimensions D(q), and singularity spectra f(α)
 
 ![τ(q), D(q), and f(α) with ±1σ error bars over five realizations, a = 1.34, b = 0.34567](/images/henon/spectra-a1.34-b0.34567.png)
 
-## Lyapunov exponents and generalized exponents
+*Details & figures soon.*
+
+</details>
+
+<details markdown="1">
+<summary style="font-size:1.3em; font-weight:bold; cursor:pointer; margin:1em 0 0.5em;">Lyapunov exponents and generalized exponents</summary>
 
 ![Largest Lyapunov exponent λ₁ of the Hénon map as a surface over the (a, b) parameter grid](/images/henon/lyapunov-grid.png)
 
 ![Generalized Lyapunov exponents L(q)/q for a = 1.4, b = 0.3](/images/henon/generalized-exponents-a1.4-b0.3.png)
 
-## Lacunarity
+*Details & figures soon.*
+
+</details>
+
+<details markdown="1">
+<summary style="font-size:1.3em; font-weight:bold; cursor:pointer; margin:1em 0 0.5em;">Lacunarity</summary>
+
+*Details & figures soon.*
+
+</details>
