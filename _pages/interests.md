@@ -41,8 +41,8 @@ My everyday machine for CNN research (see the [Hénon map project](/portfolio/he
 </figure>
 
 <figure>
-  <img src="/images/pc-build/2026-11-29.jpg" alt="A metal hard drive rack holding a 3.5-inch drive, with a second salvaged drive and SATA cables on the desk beside it">
-  <figcaption>November 29, 2026: the hard drive rack and salvaged 1 TB drives.</figcaption>
+  <img src="/images/pc-build/2026-11-29.jpg" alt="A metal hard drive rack with a drive resting in it, not yet installed, and a second salvaged drive and SATA cables on the desk beside it">
+  <figcaption>November 29, 2026: the drive rack and salvaged drives as they are now, before setup.</figcaption>
 </figure>
 
 **November 29, 2026:** I was running out of storage for old trajectory files and research outputs, so I added a hard drive rack and filled it with 1 TB drives pulled from an old computer, a game console, and a few other devices. They hold large datasets that I move back and forth as needed.
