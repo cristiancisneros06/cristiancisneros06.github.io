@@ -23,11 +23,21 @@ To separate geometry from the underlying invariant measure, I augment the traini
   <figcaption>Hénon attractors after torus automorphisms.</figcaption>
 </figure>
 
-**Multifractal analysis.** To characterize each attractor's invariant measure, I estimate its generalized dimensions D(q) from box-counting estimates of the mass exponents τ(q). I then get the singularity spectrum f(α) by a Legendre transform, and cross-check it with a nearest-neighbor (Badii–Politi) estimator. I don't smooth the spectra, so differences between classes aren't artifacts of the fitting. These spectra are among the statistics I compare against the networks' predictions. They don't pin down the dynamics on their own: for example, the information dimension D₁ fixes only the ratio λ₁/|λ₂| of the Lyapunov exponents, not the exponents themselves. I apply the same multifractal methods from my [earlier work on genomic point-sets](/portfolio/multifractal-genomic-point-sets/).
-
 Alongside the histogram model, I'm training a sequence model on consecutive stretches of orbits. I compare both models' predictions across a grid of Hénon parameters against Lyapunov exponents, multifractal spectra, generalized exponents, and lacunarity.
 
 <figure>
   <img src="/images/henon/pipeline.svg" alt="Pipeline: a Hénon orbit becomes either a 2-D histogram, augmented with torus automorphisms and nonlinear shears and passed to a histogram CNN, or time-ordered orbit windows passed to a sequence CNN; both models' predictions are compared with Lyapunov exponents, multifractal spectra, generalized exponents, and lacunarity">
   <figcaption>Pipeline overview.</figcaption>
 </figure>
+
+## Dimension spectrum
+
+### D<sub>q</sub>
+
+### τ(q)
+
+### f(α)
+
+## Lyapunov exponents and generalized exponents
+
+## Lacunarity
