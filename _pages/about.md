@@ -17,7 +17,7 @@ My interests are **nonlinear dynamics**, **multifractals**, and **classification
 
 Many physical systems and processes can be reduced to, and analyzed as, discrete-time dynamical systems. I'm interested in their invariants: how a seemingly static picture evolves as the system's parameters vary, and how that change shows up in its dynamical properties.
 
-On the machine-learning side, I study how measure-preserving data augmentation changes the signal a CNN learns and responds to in classification problems, currently for the Hénon map.
+On the machine-learning side, I study what CNNs learn when classifying chaotic dynamics, currently from Hénon map orbits.
 
 Outside research
 ======
