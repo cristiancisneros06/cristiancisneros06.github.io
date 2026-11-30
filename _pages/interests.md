@@ -24,7 +24,7 @@ My everyday machine for CNN research (see the [Hénon map project](/portfolio/he
 * **Cooling:** Corsair AIO liquid cooler
 * **GPUs:** NVIDIA RTX 2000 Ada; NVIDIA RTX 4060
 * **Memory:** 128 GB DDR4-3200 (4 × 32 GB)
-* **Storage:** Samsung 9100 Pro 2 TB NVMe SSD; Samsung 870 QVO 1 TB SATA SSD
+* **Storage:** Samsung 9100 Pro 2 TB NVMe SSD; Samsung 870 QVO 1 TB SATA SSD; hard drive rack of salvaged 1 TB drives for bulk data
 * **Power supply:** 1000 W
 
 ### Build log
@@ -39,6 +39,13 @@ My everyday machine for CNN research (see the [Hénon map project](/portfolio/he
   <img src="/images/pc-build/2026-11-01.jpg" alt="The PC on November 1, 2026, with an RTX 2000 Ada installed above the RTX 4060">
   <figcaption>November 1, 2026: RTX 2000 Ada installed above the RTX 4060.</figcaption>
 </figure>
+
+<figure>
+  <img src="/images/pc-build/2026-11-29.jpg" alt="A metal hard drive rack holding a 3.5-inch drive, with a second salvaged drive and SATA cables on the desk beside it">
+  <figcaption>November 29, 2026: the hard drive rack and salvaged 1 TB drives.</figcaption>
+</figure>
+
+**November 29, 2026:** I was running out of storage for old trajectory files and research outputs, so I added a hard drive rack and filled it with 1 TB drives pulled from an old computer, a game console, and a few other devices. They hold large datasets that I move back and forth as needed.
 
 **November 1, 2026:** Added an NVIDIA RTX 2000 Ada alongside the RTX 4060 so I can run training jobs in parallel, and it has already sped up training. The memory looks the same as before, but it's now four 32 GB sticks: through local sales and trades, I swapped my original 4 × 16 GB kit for two 2 × 32 GB kits.
 
