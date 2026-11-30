@@ -32,12 +32,18 @@ Alongside the histogram model, I'm training a sequence model on consecutive stre
 
 ## Dimension spectrum
 
-### D<sub>q</sub>
+Mass exponents τ(q), generalized dimensions D(q), and singularity spectra f(α), computed by box counting and a Legendre transform. These are preliminary results. Different numerical methods give different estimates, and how far they disagree depends on each attractor's geometry and on each method's own instabilities. For negative q, box counting becomes unstable: sparsely populated boxes dominate the sum, so it overestimates. The first figure has no error bars; it's only meant to show how the curves change with the parameters.
 
-### τ(q)
+![τ(q), D(q), and f(α) for five Hénon parameter sets](/images/henon/spectra-comparison.png)
 
-### f(α)
+![τ(q), D(q), and f(α) with ±1σ error bars over five realizations, a = 1.4, b = 0.3](/images/henon/spectra-a1.4-b0.3.png)
+
+![τ(q), D(q), and f(α) with ±1σ error bars over five realizations, a = 1.34, b = 0.34567](/images/henon/spectra-a1.34-b0.34567.png)
 
 ## Lyapunov exponents and generalized exponents
+
+![Largest Lyapunov exponent λ₁ of the Hénon map as a surface over the (a, b) parameter grid](/images/henon/lyapunov-grid.png)
+
+![Generalized Lyapunov exponents L(q)/q for a = 1.4, b = 0.3](/images/henon/generalized-exponents-a1.4-b0.3.png)
 
 ## Lacunarity
