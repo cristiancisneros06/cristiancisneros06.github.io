@@ -1,19 +1,31 @@
 ---
 title: "CNN Classification of Invariant-Measure-Preserving Deformations of the Hénon Map"
-excerpt: "November 2025 – present. How measure-preserving data augmentation changes what a convolutional neural network learns when classifying the Hénon map across parameter regimes."
+excerpt: "June 2026 – present. How measure-preserving data augmentation changes what a convolutional neural network learns when classifying the Hénon map across parameter regimes."
 collection: portfolio
 permalink: /portfolio/henon-cnn/
 ---
 
-<!-- TODO: Replace this paragraph with your 2–3 sentence description. -->
-I train convolutional neural networks to classify the Hénon map's invariant measures across different parameter regimes, and study how deformations that preserve the invariant measure, used as data augmentation, change the signal the network learns and responds to.
+A project with Dr. Gemunu Gunaratne at the University of Houston, ongoing since June 2026.
 
-*Pictures and details coming soon.*
+I train convolutional neural networks to tell apart chaotic Hénon attractors at nearby parameter values, using 2-D histograms of long orbits as input. I choose the classes so that some share a Lyapunov exponent while differing in other statistics. That lets me ask what the network actually picks up on: the attractor's geometry, its multifractal spectrum, its Lyapunov exponents, or some combination.
 
-<!-- TODO: Add figures. Upload images to the images/ folder, then add lines like:
-![Short description of the figure](/images/henon-figure-1.png)
--->
+<figure class="half">
+  <img src="/images/henon/attractor-a1.4-b0.3.png" alt="The Hénon attractor at a = 1.4, b = 0.3">
+  <img src="/images/henon/attractor-a1.39-b0.32.png" alt="The Hénon attractor at a = 1.39, b = 0.32">
+  <figcaption>The Hénon attractor at two nearby parameter values, with no augmentation applied.</figcaption>
+</figure>
 
-<!-- TODO: Once the code is on GitHub, add:
-[Code on GitHub](https://github.com/cristiancisneros06/REPO-NAME)
--->
+To separate geometry from the underlying invariant measure, I augment the training data with torus automorphisms and nonlinear shears. Torus automorphisms are integer-matrix maps applied mod 1, and the nonlinear shears are smooth deformations. Both scramble the attractor's shape while preserving the measure's local structure. I introduce them as a curriculum, gradually increasing their strength, and run control experiments to check that the network is learning real differences between classes.
+
+<figure class="half">
+  <img src="/images/henon/torus-automorphism-1.png" alt="A Hénon attractor histogram after a torus automorphism, wrapped onto the unit square">
+  <img src="/images/henon/torus-automorphism-2.png" alt="A Hénon attractor histogram after a different torus automorphism, wrapped onto the unit square">
+  <figcaption>Hénon attractors after torus automorphisms.</figcaption>
+</figure>
+
+Alongside the histogram model, I'm training a sequence model on consecutive stretches of orbits. I compare both models' predictions across a grid of Hénon parameters against Lyapunov exponents, multifractal spectra, generalized exponents, and lacunarity.
+
+<figure>
+  <img src="/images/henon/pipeline.svg" alt="Pipeline: a Hénon orbit becomes either a 2-D histogram, augmented with torus automorphisms and nonlinear shears and passed to a histogram CNN, or time-ordered orbit windows passed to a sequence CNN; both models' predictions are compared with Lyapunov exponents, multifractal spectra, generalized exponents, and lacunarity">
+  <figcaption>Pipeline overview.</figcaption>
+</figure>

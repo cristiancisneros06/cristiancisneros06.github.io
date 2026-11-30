@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 25 960 320" font-family="Helvetica, Arial, sans-serif">
+  <rect y="25" width="960" height="320" fill="#000"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#bbb"/>
+    </marker>
+  </defs>
+  <style>
+    .box{fill:#0b0b0b;stroke:#00e5e5;stroke-width:1.5}
+    .box2{fill:#0b0b0b;stroke:#888;stroke-width:1.5}
+    .t{fill:#fff;font-size:15px;text-anchor:middle}
+    .s{fill:#aaa;font-size:12px;text-anchor:middle}
+    .l{stroke:#bbb;stroke-width:1.5;fill:none}
+  </style>
+
+  <!-- Orbit -->
+  <rect class="box" x="20" y="150" width="150" height="80" rx="8"/>
+  <text class="t" x="95" y="185">Hénon orbit</text>
+  <text class="s" x="95" y="205">transients discarded</text>
+
+  <!-- Histogram branch -->
+  <path class="l" d="M170,175 L200,175 L200,95 L225,95" marker-end="url(#a)"/>
+  <rect class="box" x="230" y="55" width="150" height="80" rx="8"/>
+  <text class="t" x="305" y="90">2-D histogram</text>
+  <text class="s" x="305" y="110">image of the point set</text>
+
+  <path class="l" d="M380,95 L405,95" marker-end="url(#a)"/>
+  <rect class="box" x="410" y="40" width="170" height="110" rx="8"/>
+  <text class="t" x="495" y="75">Augmentation</text>
+  <text class="s" x="495" y="97">torus automorphisms</text>
+  <text class="s" x="495" y="114">nonlinear shears</text>
+  <text class="s" x="495" y="131">(curriculum)</text>
+
+  <path class="l" d="M580,95 L605,95" marker-end="url(#a)"/>
+  <rect class="box" x="610" y="55" width="130" height="80" rx="8"/>
+  <text class="t" x="675" y="90">Histogram</text>
+  <text class="t" x="675" y="110">CNN</text>
+
+  <!-- Sequence branch -->
+  <path class="l" d="M170,205 L200,205 L200,285 L225,285" marker-end="url(#a)"/>
+  <rect class="box" x="230" y="245" width="150" height="80" rx="8"/>
+  <text class="t" x="305" y="280">Orbit windows</text>
+  <text class="s" x="305" y="300">consecutive, time-ordered</text>
+
+  <path class="l" d="M380,285 L605,285" marker-end="url(#a)"/>
+  <rect class="box" x="610" y="245" width="130" height="80" rx="8"/>
+  <text class="t" x="675" y="280">Sequence</text>
+  <text class="t" x="675" y="300">CNN</text>
+
+  <!-- Comparison -->
+  <path class="l" d="M740,95 L770,95 L770,175 L795,175" marker-end="url(#a)"/>
+  <path class="l" d="M740,285 L770,285 L770,205 L795,205" marker-end="url(#a)"/>
+  <rect class="box2" x="800" y="120" width="145" height="140" rx="8"/>
+  <text class="t" x="872" y="150">Compare</text>
+  <text class="t" x="872" y="168">predictions with</text>
+  <text class="s" x="872" y="192">Lyapunov exponents</text>
+  <text class="s" x="872" y="209">multifractal spectra</text>
+  <text class="s" x="872" y="226">generalized exponents</text>
+  <text class="s" x="872" y="243">lacunarity</text>
+</svg>
